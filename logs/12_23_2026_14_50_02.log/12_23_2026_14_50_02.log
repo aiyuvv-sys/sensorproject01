@@ -1,0 +1,68 @@
+[2026-12-23 14:50:05,058] 224 werkzeug - WARNING -  * Debugger is active!
+[2026-12-23 14:50:05,064] 224 werkzeug - WARNING -  * Debugger is active!
+[2026-12-23 14:50:05,064] 224 werkzeug - WARNING -  * Debugger is active!
+[2026-12-23 14:50:05,064] 224 werkzeug - WARNING -  * Debugger is active!
+[2026-12-23 14:50:05,074] 224 werkzeug - INFO -  * Debugger PIN: 381-928-312
+[2026-12-23 14:50:05,076] 224 werkzeug - INFO -  * Debugger PIN: 381-928-312
+[2026-12-23 14:50:05,078] 224 werkzeug - INFO -  * Debugger PIN: 381-928-312
+[2026-12-23 14:50:05,079] 224 werkzeug - INFO -  * Debugger PIN: 381-928-312
+[2026-12-23 14:51:33,078] 64 root - INFO - Entered initiate_data_ingestion method of DataIngestion class
+[2026-12-23 14:51:33,078] 43 root - INFO - Exporting data from mongodb
+[2026-12-23 14:51:34,514] 64 root - INFO - Entered initiate_data_ingestion method of DataIngestion class
+[2026-12-23 14:51:34,514] 43 root - INFO - Exporting data from mongodb
+[2026-12-23 14:51:34,818] 52 root - INFO - saving exported data into feature store file path :artifacts
+[2026-12-23 14:51:34,867] 69 root - INFO - got the data from mongodb
+[2026-12-23 14:51:34,867] 70 root - INFO - exited initiate_data_ingestion method of DataIngestion class
+[2026-12-23 14:51:34,867] 62 root - INFO - Entered initiate data transformation method of data transformation class
+[2026-12-23 14:51:35,090] 49 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-23 14:51:35,098] 57 root - INFO - Exited the save_object method of MainUtils class
+[2026-12-23 14:51:35,099] 131 root - INFO - Splitting training and testing input and target feature
+[2026-12-23 14:51:35,099] 140 root - INFO - Extracting model config file path
+[2026-12-23 14:51:37,564] 52 root - INFO - saving exported data into feature store file path :artifacts
+[2026-12-23 14:51:37,677] 69 root - INFO - got the data from mongodb
+[2026-12-23 14:51:37,677] 70 root - INFO - exited initiate_data_ingestion method of DataIngestion class
+[2026-12-23 14:51:37,677] 62 root - INFO - Entered initiate data transformation method of data transformation class
+[2026-12-23 14:51:38,037] 49 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-23 14:51:38,047] 57 root - INFO - Exited the save_object method of MainUtils class
+[2026-12-23 14:51:38,050] 131 root - INFO - Splitting training and testing input and target feature
+[2026-12-23 14:51:38,050] 140 root - INFO - Extracting model config file path
+[2026-12-23 14:52:24,726] 64 root - INFO - Entered initiate_data_ingestion method of DataIngestion class
+[2026-12-23 14:52:24,726] 43 root - INFO - Exporting data from mongodb
+[2026-12-23 14:52:27,125] 52 root - INFO - saving exported data into feature store file path :artifacts
+[2026-12-23 14:52:27,194] 69 root - INFO - got the data from mongodb
+[2026-12-23 14:52:27,194] 70 root - INFO - exited initiate_data_ingestion method of DataIngestion class
+[2026-12-23 14:52:27,194] 62 root - INFO - Entered initiate data transformation method of data transformation class
+[2026-12-23 14:52:27,431] 49 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-23 14:52:27,433] 57 root - INFO - Exited the save_object method of MainUtils class
+[2026-12-23 14:52:27,435] 131 root - INFO - Splitting training and testing input and target feature
+[2026-12-23 14:52:27,435] 140 root - INFO - Extracting model config file path
+[2026-12-23 14:52:27,764] 64 root - INFO - Entered initiate_data_ingestion method of DataIngestion class
+[2026-12-23 14:52:27,764] 43 root - INFO - Exporting data from mongodb
+[2026-12-23 14:52:30,606] 52 root - INFO - saving exported data into feature store file path :artifacts
+[2026-12-23 14:52:30,675] 69 root - INFO - got the data from mongodb
+[2026-12-23 14:52:30,675] 70 root - INFO - exited initiate_data_ingestion method of DataIngestion class
+[2026-12-23 14:52:30,675] 62 root - INFO - Entered initiate data transformation method of data transformation class
+[2026-12-23 14:52:30,907] 49 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-23 14:52:30,907] 57 root - INFO - Exited the save_object method of MainUtils class
+[2026-12-23 14:52:30,909] 131 root - INFO - Splitting training and testing input and target feature
+[2026-12-23 14:52:30,909] 140 root - INFO - Extracting model config file path
+[2026-12-23 14:52:44,860] 171 root - INFO - Best found model on both training and testing dataset
+[2026-12-23 14:52:44,860] 173 root - INFO - Saving model at path: artifacts\model.pkl
+[2026-12-23 14:52:44,862] 49 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-23 14:52:44,895] 57 root - INFO - Exited the save_object method of MainUtils class
+[2026-12-23 14:52:44,905] 224 werkzeug - INFO - 127.0.0.1 - - [23/Dec/2026 14:52:44] "GET /train HTTP/1.1" 200 -
+[2026-12-23 14:53:04,886] 171 root - INFO - Best found model on both training and testing dataset
+[2026-12-23 14:53:04,886] 173 root - INFO - Saving model at path: artifacts\model.pkl
+[2026-12-23 14:53:04,886] 49 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-23 14:53:04,898] 57 root - INFO - Exited the save_object method of MainUtils class
+[2026-12-23 14:53:04,902] 224 werkzeug - INFO - 127.0.0.1 - - [23/Dec/2026 14:53:04] "GET /train HTTP/1.1" 200 -
+[2026-12-23 14:53:39,747] 171 root - INFO - Best found model on both training and testing dataset
+[2026-12-23 14:53:39,747] 173 root - INFO - Saving model at path: artifacts\model.pkl
+[2026-12-23 14:53:39,747] 49 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-23 14:53:39,751] 57 root - INFO - Exited the save_object method of MainUtils class
+[2026-12-23 14:53:39,751] 224 werkzeug - INFO - 127.0.0.1 - - [23/Dec/2026 14:53:39] "GET /train HTTP/1.1" 200 -
+[2026-12-23 14:53:40,396] 171 root - INFO - Best found model on both training and testing dataset
+[2026-12-23 14:53:40,396] 173 root - INFO - Saving model at path: artifacts\model.pkl
+[2026-12-23 14:53:40,398] 49 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-23 14:53:40,400] 57 root - INFO - Exited the save_object method of MainUtils class
+[2026-12-23 14:53:40,400] 224 werkzeug - INFO - 127.0.0.1 - - [23/Dec/2026 14:53:40] "GET /train HTTP/1.1" 200 -

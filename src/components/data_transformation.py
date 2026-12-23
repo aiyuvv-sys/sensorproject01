@@ -71,6 +71,8 @@ class DataTransformation:
 
             preprocessor = self.get_data_transformer_object()
 
+            X_train = X_train.drop(columns=['Unnamed: 0'], errors='ignore')
+            X_test = X_test.drop(columns=['Unnamed: 0'], errors='ignore')
             X_train_scaled = preprocessor.fit_transform(X_train)
             X_test_scaled = preprocessor.transform(X_test)
 

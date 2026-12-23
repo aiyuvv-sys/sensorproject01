@@ -1,0 +1,14 @@
+[2026-12-23 13:21:24,546] 224 werkzeug - WARNING -  * Debugger is active!
+[2026-12-23 13:21:24,554] 224 werkzeug - INFO -  * Debugger PIN: 381-928-312
+[2026-12-23 13:49:26,914] 64 root - INFO - Entered initiate_data_ingestion method of DataIngestion class
+[2026-12-23 13:49:26,914] 43 root - INFO - Exporting data from mongodb
+[2026-12-23 13:50:38,308] 52 root - INFO - saving exported data into feature store file path :artifacts
+[2026-12-23 13:50:43,094] 69 root - INFO - got the data from mongodb
+[2026-12-23 13:50:43,094] 70 root - INFO - exited initiate_data_ingestion method of DataIngestion class
+[2026-12-23 13:50:43,096] 62 root - INFO - Entered initiate data transformation method of data transformation class
+[2026-12-23 13:50:47,904] 224 werkzeug - INFO - 127.0.0.1 - - [23/Dec/2026 13:50:47] "[35m[1mGET /train HTTP/1.1[0m" 500 -
+[2026-12-23 13:50:47,919] 224 werkzeug - INFO - 127.0.0.1 - - [23/Dec/2026 13:50:47] "GET /train?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+[2026-12-23 13:50:47,921] 224 werkzeug - INFO - 127.0.0.1 - - [23/Dec/2026 13:50:47] "GET /train?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+[2026-12-23 13:50:47,933] 224 werkzeug - INFO - 127.0.0.1 - - [23/Dec/2026 13:50:47] "GET /train?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+[2026-12-23 13:50:47,972] 224 werkzeug - INFO - 127.0.0.1 - - [23/Dec/2026 13:50:47] "[36mGET /train?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+[2026-12-23 14:15:07,215] 224 werkzeug - INFO -  * Detected change in 'C:\\Users\\aiyuv\\Downloads\\sensor project\\src\\constant\\__init__.py', reloading

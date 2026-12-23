@@ -1,0 +1,14 @@
+[2026-12-23 15:16:13,465] 64 root - INFO - Entered initiate_data_ingestion method of DataIngestion class
+[2026-12-23 15:16:13,465] 43 root - INFO - Exporting data from mongodb
+[2026-12-23 15:16:22,390] 52 root - INFO - saving exported data into feature store file path :artifacts
+[2026-12-23 15:16:22,450] 69 root - INFO - got the data from mongodb
+[2026-12-23 15:16:22,450] 70 root - INFO - exited initiate_data_ingestion method of DataIngestion class
+[2026-12-23 15:16:22,450] 62 root - INFO - Entered initiate data transformation method of data transformation class
+[2026-12-23 15:16:22,584] 49 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-23 15:16:22,590] 57 root - INFO - Exited the save_object method of MainUtils class
+[2026-12-23 15:16:22,593] 131 root - INFO - Splitting training and testing input and target feature
+[2026-12-23 15:16:22,593] 140 root - INFO - Extracting model config file path
+[2026-12-23 15:17:00,819] 171 root - INFO - Best found model on both training and testing dataset
+[2026-12-23 15:17:00,819] 173 root - INFO - Saving model at path: artifacts\model.pkl
+[2026-12-23 15:17:00,819] 49 root - INFO - Entered the save_object method of MainUtils class
+[2026-12-23 15:17:00,821] 57 root - INFO - Exited the save_object method of MainUtils class
